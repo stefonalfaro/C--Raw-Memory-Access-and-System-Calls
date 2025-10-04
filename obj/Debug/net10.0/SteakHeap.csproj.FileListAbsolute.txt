@@ -1,0 +1,14 @@
+/home/stefonalfaro/Documents/CodeLearning/C#/SteakHeap/bin/Debug/net10.0/SteakHeap
+/home/stefonalfaro/Documents/CodeLearning/C#/SteakHeap/bin/Debug/net10.0/SteakHeap.deps.json
+/home/stefonalfaro/Documents/CodeLearning/C#/SteakHeap/bin/Debug/net10.0/SteakHeap.runtimeconfig.json
+/home/stefonalfaro/Documents/CodeLearning/C#/SteakHeap/bin/Debug/net10.0/SteakHeap.dll
+/home/stefonalfaro/Documents/CodeLearning/C#/SteakHeap/bin/Debug/net10.0/SteakHeap.pdb
+/home/stefonalfaro/Documents/CodeLearning/C#/SteakHeap/obj/Debug/net10.0/SteakHeap.GeneratedMSBuildEditorConfig.editorconfig
+/home/stefonalfaro/Documents/CodeLearning/C#/SteakHeap/obj/Debug/net10.0/SteakHeap.AssemblyInfoInputs.cache
+/home/stefonalfaro/Documents/CodeLearning/C#/SteakHeap/obj/Debug/net10.0/SteakHeap.AssemblyInfo.cs
+/home/stefonalfaro/Documents/CodeLearning/C#/SteakHeap/obj/Debug/net10.0/SteakHeap.csproj.CoreCompileInputs.cache
+/home/stefonalfaro/Documents/CodeLearning/C#/SteakHeap/obj/Debug/net10.0/SteakHeap.dll
+/home/stefonalfaro/Documents/CodeLearning/C#/SteakHeap/obj/Debug/net10.0/refint/SteakHeap.dll
+/home/stefonalfaro/Documents/CodeLearning/C#/SteakHeap/obj/Debug/net10.0/SteakHeap.pdb
+/home/stefonalfaro/Documents/CodeLearning/C#/SteakHeap/obj/Debug/net10.0/SteakHeap.genruntimeconfig.cache
+/home/stefonalfaro/Documents/CodeLearning/C#/SteakHeap/obj/Debug/net10.0/ref/SteakHeap.dll
